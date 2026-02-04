@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Docs"
+  short_description: "Human-sounding, natural-flow documents"
+  default_prompt: "Use $human-docs to make this document feel human-written, with a natural voice and clear flow."
